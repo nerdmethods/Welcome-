@@ -1,18 +1,37 @@
-Hi, I'm nerdmethods 👋
-Ethical hacker / security researcher focused on web application security and responsible disclosure.
+<div align="center">
 
-🔍 What I do
-Bug bounty hunting through authorized programs (HackerOne, Bugcrowd, etc.)
-Chaining vulnerabilities into full remote code execution (RCE) — I especially enjoy mapping out a path from an initial foothold (SSRF, deserialization, file upload, injection, etc.) all the way to code execution
-Web application security testing — business logic flaws, auth/authz issues, API security
-Writing up findings clearly and responsibly, within program scope and disclosure rules
+# hey, i'm nerdmethods 👋
 
+ethical hacker chasing full RCE chains.
 
-📜 Principles
-I only test systems I'm authorized to test, under explicit program scope.
-Responsible disclosure, always. I will NEVER publish an exploit before it has been fixed.
-Documenting clearly so reports are reproducible and actionable.
-📫 Reach me
-Email: nerdmethods@wearehackerone.com
-X: nerdmethods
-⭐️ Open to collaborating on CTFs, writeups, and security research.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2EE86B&center=true&vCenter=true&width=600&lines=foothold+%E2%86%92+chain+%E2%86%92+RCE;authorized+testing+only;responsible+disclosure%2C+always" alt="Typing SVG" />
+
+![Profile Views](https://komarev.com/ghpvc/?username=nerdmethods&style=flat-square&color=2EE86B)
+
+</div>
+
+---
+
+### what i'm about
+
+I spend most of my time on bug bounty programs, digging for the kind of bugs that chain together into massive issues. SSRF into deserialization, file upload into code exec, that sort of thing. Less interested in one-off low-impact findings, more interested in proving actual damage.
+
+Everything I do is inside authorized scope, with clean writeups and responsible disclosure.
+
+### 📫 find me
+
+<div align="center">
+
+[![X](https://img.shields.io/badge/X-nerdmethods-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nerdmethods)
+[![HackerOne](https://img.shields.io/badge/HackerOne-nerdmethods-black?style=for-the-badge&logo=hackerone&logoColor=red)](https://hackerone.com/nerdmethods)
+[![Email](https://img.shields.io/badge/Email-nerdmethods%40wearehackerone.com-black?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nerdmethods@wearehackerone.com)
+
+</div>
+
+---
+
+<div align="center">
+
+always down to talk CTFs, chains, or writeups.
+
+</div>
